@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-item {
+  padding: 18px 30px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.active {
+  background: #e9edf3;
+}
+
+.title {
+  padding: 30px;
+  font-size: 48px;
+  background: #f0f1f5;
+  margin: 0;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.users {
+  width: 100%;
+}
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.left h2 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 28px;
+  border-radius: 20px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.available {
+  background: #e4f8e7;
+  color: green;
+  box-shadow: 0px 0px 15px rgba(0,255,0,0.3);
+}
+
+.busy {
+  background: #ffe7dc;
+  color: #ff6600;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 30px;
+  background: hotpink;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 5px solid black;
+}git add .
